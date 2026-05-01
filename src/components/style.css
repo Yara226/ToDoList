@@ -1,0 +1,30 @@
+.sudoElem{
+    position: relative;
+text-align: center;
+font-family: A;
+  
+}
+
+.hover :hover {
+ box-shadow: 0px 10px 20px rgba(0,0,0,0.4)!important;
+}
+.Scale{
+    transition: all 0.2s ;
+}
+.Scale:hover{
+padding-bottom: 10px;
+padding-top: 10px;
+box-shadow: 0px 10px 20px rgba(0,0,0,0.4)!important;
+}
+.btnFontColor{
+    color: white;
+    font-family: A!important;
+    font-weight: 600!important;
+}
+/* //Font */
+@font-face{
+    font-family: a;
+    src:url("../../public/Fonts/ReadexPro-Bold.ttf");
+    font-weight: 900;
+
+}
